@@ -88,7 +88,7 @@ public class Student {
     }
 
     public boolean isHonorStudent() {
-        return gpa >= 3.5;
+        return gpa == 3.5;
     }
 
     public void displayInfo() {
